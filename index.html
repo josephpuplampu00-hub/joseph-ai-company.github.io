@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- COMPANY DETAILS: EDIT THESE -->
+<title>ATLAS AI- Intelligent Automation & Technology | AI Automation & Intelligent Technology</title>
+<meta name="description" content="ATLAS AI- Intelligent Automation & Technology develops intelligent AI-powered business automation, digital workflows and technology solutions.">
+
+<style>
+:root {
+  --bg:#07111f;
+  --panel:#0e1d30;
+  --blue:#398bff;
+  --cyan:#4de0e8;
+  --white:#f5f8ff;
+  --muted:#aab9cc;
+  --line:rgba(255,255,255,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:Arial,Helvetica,sans-serif;
+  background:var(--bg);color:var(--white);line-height:1.7;
+}
+a{text-decoration:none;color:inherit}
+.container{width:min(1150px,90%);margin:auto}
+header{
+  position:sticky;top:0;z-index:20;
+  background:rgba(7,17,31,.96);
+  border-bottom:1px solid var(--line);
+  backdrop-filter:blur(12px);
+}
+nav{
+  min-height:76px;display:flex;align-items:center;
+  justify-content:space-between;gap:20px;
+}
+.logo{font-size:23px;font-weight:800;letter-spacing:2px}
+.logo span{color:var(--cyan)}
+.navlinks{display:flex;gap:25px;font-size:14px;color:var(--muted)}
+.navlinks a:hover{color:var(--cyan)}
+.btn{
+  display:inline-block;padding:12px 22px;border-radius:7px;
+  background:linear-gradient(110deg,var(--blue),#2864d9);
+  color:white;font-weight:700;font-size:14px;
+  transition:.2s;
+}
+.btn:hover{filter:brightness(1.15);transform:translateY(-2px)}
+.outline{
+  display:inline-block;padding:11px 20px;
+  border:1px solid #52657e;border-radius:7px;
+  font-size:14px;font-weight:600;
+}
+.hero{
+  padding:115px 0 105px;
+  background:
+  radial-gradient(ellipse at 80% 20%,rgba(57,139,255,.22),transparent 42%),
+  radial-gradient(ellipse at 10% 90%,rgba(77,224,232,.10),transparent 40%);
+}
+.eyebrow{
+  color:var(--cyan);font-size:12px;font-weight:700;
+  letter-spacing:3px;text-transform:uppercase;margin-bottom:18px;
+}
+h1{font-size:clamp(40px,7vw,75px);line-height:1.08;max-width:900px;letter-spacing:-2px}
+.gradient{
+  background:linear-gradient(90deg,var(--cyan),#729cff);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p{max-width:680px;color:var(--muted);font-size:18px;margin:25px 0 32px}
+.actions{display:flex;gap:14px;flex-wrap:wrap}
+section{padding:85px 0}
+.section-head{max-width:700px;margin-bottom:38px}
+.section-head h2,.about h2{
+  font-size:clamp(30px,4vw,45px);line-height:1.2;margin-bottom:15px;
+}
+.section-head p,.muted{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{
+  padding:27px;border:1px solid var(--line);border-radius:12px;
+  background:linear-gradient(145deg,rgba(17,37,59,.9),rgba(10,24,40,.8));
+  transition:.2s;
+}
+.card:hover{transform:translateY(-4px);border-color:rgba(77,224,232,.35)}
+.symbol{font-size:28px;margin-bottom:14px}
+.card h3{font-size:19px;margin-bottom:10px}
+.card p{font-size:14px;color:var(--muted)}
+#about{background:#091625}
+.about{
+  display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center;
+}
+.about p{color:var(--muted);margin-bottom:16px}
+.features{display:grid;gap:13px}
+.feature{
+  padding:18px;border:1px solid var(--line);
+  background:var(--panel);border-radius:9px;
+}
+.feature strong{display:block}
+.feature span{font-size:13px;color:var(--muted)}
+.steps{counter-reset:step}
+.steps .card{padding-top:55px;position:relative}
+.steps .card:before{
+  counter-increment:step;content:"0" counter(step);
+  position:absolute;top:18px;left:27px;
+  color:var(--cyan);font-weight:800;
+}
+.pills{display:flex;flex-wrap:wrap;gap:12px}
+.pill{
+  border:1px solid var(--line);border-radius:30px;
+  padding:10px 17px;color:#d5e2f3;font-size:14px;
+  background:var(--panel);
+}
+.contact-box{
+  text-align:center;padding:70px 30px;border-radius:16px;
+  border:1px solid rgba(77,224,232,.2);
+  background:radial-gradient(ellipse at top,rgba(57,139,255,.18),transparent 70%),var(--panel);
+}
+.contact-box h2{font-size:clamp(29px,4vw,43px);margin-bottom:14px}
+.contact-box p{max-width:650px;margin:0 auto 25px;color:var(--muted)}
+.contact-links{
+  display:flex;justify-content:center;gap:13px;flex-wrap:wrap;margin-top:25px;
+}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:13px}
+.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:760px){
+  .navlinks{display:none}
+  .hero{padding:80px 0 70px}
+  .grid{grid-template-columns:1fr}
+  .about{grid-template-columns:1fr;gap:30px}
+  section{padding:65px 0}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container">
+<nav>
+<a class="logo" href="#home">ATLAS AI- Intelligent Automation & Technology</a>
+<div class="navlinks">
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#approach">Our Approach</a>
+<a href="#industries">Industries</a>
+<a href="#contact">Contact</a>
+</div>
+<a class="btn" href="#contact">Let's Talk</a>
+</nav>
+</div>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+<div class="container">
+<div class="eyebrow">Artificial Intelligence • Automation • Technology</div>
+<h1>Transforming business operations through <span class="gradient">intelligent technology.</span></h1>
+<p>
+We develop and explore AI-powered systems that help organisations
+streamline operations, reduce repetitive work, improve customer
+experiences and unlock new opportunities through automation.
+</p>
+<div class="actions">
+<a class="btn" href="#services">Explore Our Solutions</a>
+<a class="outline" href="#contact">Discuss a Project</a>
+</div>
+</div>
+</section>
+
+<section id="about">
+<div class="container about">
+<div>
+<div class="eyebrow">Who We Are</div>
+<h2>Building technology around real business needs.</h2>
+<p>
+ATLAS AI- Intelligent Automation & Technology is an AI and technology initiative focused on
+developing intelligent automation systems and practical digital
+solutions for modern organisations.
+</p>
+<p>
+We believe technology should do more than look impressive.
+It should solve real problems, improve efficiency and help
+businesses operate more effectively.
+</p>
+<p>
+Our approach is centred on understanding each organisation's
+needs and exploring the right technology to address them.
+</p>
+</div>
+<div class="features">
+<div class="feature">
+<strong>Practical Innovation</strong>
+<span>Technology focused on solving genuine business challenges.</span>
+</div>
+<div class="feature">
+<strong>Intelligent Automation</strong>
+<span>Reducing repetitive tasks through connected systems.</span>
+</div>
+<div class="feature">
+<strong>Scalable Solutions</strong>
+<span>Developing systems that can evolve as organisations grow.</span>
+</div>
+<div class="feature">
+<strong>Global Perspective</strong>
+<span>Open to opportunities and collaborations across markets.</span>
+</div>
+</div>
+</div>
+</section>
+
+<section id="services">
+<div class="container">
+<div class="section-head">
+<div class="eyebrow">Our Services</div>
+<h2>Technology solutions designed to move businesses forward.</h2>
+<p>
+We focus on practical applications of artificial intelligence,
+automation and digital systems.
+</p>
+</div>
+
+<div class="grid">
+<div class="card">
+<div class="symbol">⚙️</div>
+<h3>Business Process Automation</h3>
+<p>Automating repetitive business activities and improving operational workflows.</p>
+</div>
+
+<div class="card">
+<div class="symbol">🤖</div>
+<h3>AI Customer Support</h3>
+<p>Intelligent customer enquiry handling, assistance and follow-up systems.</p>
+</div>
+
+<div class="card">
+<div class="symbol">📊</div>
+<h3>Business Intelligence</h3>
+<p>Organising information and developing tools that support better decisions.</p>
+</div>
+
+<div class="card">
+<div class="symbol">🔗</div>
+<h3>System Integration</h3>
+<p>Connecting digital platforms, applications and business tools into coordinated workflows.</p>
+</div>
+
+<div class="card">
+<div class="symbol">🧠</div>
+<h3>AI-Powered Applications</h3>
+<p>Developing intelligent applications for specific business requirements.</p>
+</div>
+
+<div class="card">
+<div class="symbol">🚀</div>
+<h3>Digital Transformation</h3>
+<p>Exploring how organisations can use modern technology to improve their operations.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="approach">
+<div class="container">
+<div class="section-head">
+<div class="eyebrow">Our Approach</div>
+<h2>Understand the challenge. Design the solution. Build with purpose.</h2>
+<p>Every project should begin with the problem that needs to be solved.</p>
+</div>
+
+<div class="grid steps">
+<div class="card">
+<h3>Discovery</h3>
+<p>Understand the organisation, its objectives, current processes and challenges.</p>
+</div>
+<div class="card">
+<h3>Solution Design</h3>
+<p>Identify suitable technologies and develop a clear implementation plan.</p>
+</div>
+<div class="card">
+<h3>Development</h3>
+<p>Build, test and refine the agreed solution based on requirements and feedback.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="industries">
+<div class="container">
+<div class="section-head">
+<div class="eyebrow">Industries</div>
+<h2>Exploring opportunities across industries.</h2>
+<p>
+We are open to working with organisations across different sectors
+where intelligent automation and technology can create value.
+</p>
+</div>
+
+<div class="pills">
+<span class="pill">Financial Services</span>
+<span class="pill">Insurance</span>
+<span class="pill">Real Estate</span>
+<span class="pill">Travel & Tourism</span>
+<span class="pill">Healthcare</span>
+<span class="pill">Retail & E-commerce</span>
+<span class="pill">Logistics</span>
+<span class="pill">Professional Services</span>
+<span class="pill">Hospitality</span>
+<span class="pill">Technology</span>
+<span class="pill">Education</span>
+<span class="pill">Manufacturing</span>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<div class="container">
+<div class="contact-box">
+<div class="eyebrow">Let's Connect</div>
+<h2>Have a challenge? Let's explore a solution.</h2>
+<p>
+Whether you represent an established organisation, a growing
+business or a potential technology partner, we welcome meaningful
+conversations about AI, automation and innovation.
+</p>
+
+<a class="btn" href="mailto:josephpuplampu1@gmail.com">Send Us an Email</a>
+
+<div class="contact-links">
+<a class="outline" href="https://www.linkedin.com/in/Joseph Puplampu/" target="_blank" rel="noopener">LinkedIn</a>
+
+<a class="outline" href="https://wa.me/+233547509534" target="_blank" rel="noopener">WhatsApp</a>
+</div>
+</div>
+</div>
+</section>
+
+</main>
+
+<footer>
+<div class="container footer-inner">
+<span>© <span id="year"></span> ATLAS AI- Intelligent Automation & Technology. All rights reserved.</span>
+<span>Intelligence. Automation. Progress.</span>
+</div>
+</footer>
+
+<script>
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
